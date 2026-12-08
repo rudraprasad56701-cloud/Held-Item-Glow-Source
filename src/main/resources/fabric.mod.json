@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "held_item_glow",
+  "version": "1.1.0",
+  "name": "Held Item Glow",
+  "description": "Whatever you hold in first person gets a soft bloom glow around it, like the TAS bedwars videos.",
+  "authors": [
+    "ZyphoPlays"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "icon": "assets/held_item_glow/icon.png",
+  "mixins": [
+    "held_item_glow.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-key-binding-api-v1": "*",
+    "fabric-lifecycle-events-v1": "*"
+  },
+  "entrypoints": {
+    "client": [
+      "com.zyphoplays.helditemglow.HeldItemGlowClient"
+    ],
+    "modmenu": [
+      "com.zyphoplays.helditemglow.ModMenuIntegration"
+    ]
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
